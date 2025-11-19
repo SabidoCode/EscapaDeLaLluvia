@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Escapa de la Lluvia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Escapa de la Lluvia</h1>
+    <div class="actions">
+      <button id="btnStart" class="btn">Iniciar</button>
+      <button id="btnReset" class="btn secondary">Reiniciar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" aria-label="Panel de configuración">
+      <h2>Panel de configuración</h2>
+      <div class="grid">
+        <div class="row">
+          <label>Velocidad jugador: <span id="lblPSpeed">3</span></label>
+          <input id="playerSpeed" type="range" min="1" max="10" step="1" value="3">
+        </div>
+        <div class="row">
+          <label>Velocidad enemigo: <span id="lblESpeed">1.5</span></label>
+          <input id="enemySpeed" type="range" min="0.5" max="6" step="0.5" value="1.5">
+        </div>
+        <div class="row">
+          <label>Número de enemigos: <span id="lblEnemies">1</span></label>
+          <input id="enemyCount" type="range" min="1" max="6" step="1" value="1">
+        </div>
+        <div class="row">
+          <label>Fondo</label>
+          <select id="bgSelect">
+            <option value="grid">Cuadrícula</option>
+            <option value="space">Espacio</option>
+            <option value="grass">Pasto</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>Volumen: <span id="lblVol">70%</span></label>
+          <input id="musicVol" type="range" min="0" max="1" step="0.01" value="0.7">
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="pill">Tiempo: <span id="time">0.0</span>s</div>
+        <div class="pill">Monedas: <span id="coins">0</span></div>
+        <div class="pill">Mejor: <span id="best">0.0</span>s</div>
+        <div class="pill">Estado: <span id="status">Listo</span></div>
+      </div>
+    </section>
+
+    <section class="arena-wrap">
+      <div class="arena">
+        <div id="game" class="bg-grid" tabindex="0" aria-label="Área del juego"></div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgm" src="November_Rain.mp3" loop preload="auto"></audio>
+  <script src="main.js"></script>
+</body>
+</html>

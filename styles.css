@@ -1,0 +1,26 @@
+:root { --arena-size: 520px; --board-size: 500px; }
+* { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; }
+body { margin: 0; background: #0f172a; color: #e2e8f0; }
+header { padding: 16px 20px; border-bottom: 1px solid #23324d; display:flex; gap:14px; align-items:center; justify-content:space-between; }
+header h1 { margin: 0; font-size: 18px; font-weight: 700; }
+.actions { display:flex; gap:10px; }
+.btn { background:#2563eb; border:none; color:white; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600; }
+.btn.secondary { background:#334155; }
+main { display:grid; grid-template-columns: 320px 1fr; gap:18px; padding:18px; align-items:start; }
+.panel { background:#0b1224; border:1px solid #1f2a44; border-radius:14px; padding:14px; }
+.grid { display:grid; gap:10px; }
+.row { display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center; }
+label { font-size:13px; color:#cbd5e1; }
+input[type="range"] { width:160px; }
+.hud { margin-top:12px; display:flex; gap:10px; flex-wrap:wrap; }
+.pill { background:#111b34; border:1px solid #1f2a44; padding:6px 10px; border-radius:999px; font-size:12px; }
+.arena-wrap { display:flex; justify-content:center; }
+.arena { width:var(--arena-size); height:var(--arena-size); padding:10px; border:1px solid #1f2a44; border-radius:16px; background:#0b1224; }
+#game { position:relative; width:var(--board-size); height:var(--board-size); overflow:hidden; border-radius:12px; border:1px solid #1f2a44; background:#0b1224; }
+.bg-grid { background-image:linear-gradient(#12203b 1px, transparent 1px),linear-gradient(90deg,#12203b 1px, transparent 1px); background-size:20px 20px; background-color:#0b1224; }
+.bg-space { background:radial-gradient(circle at 20% 30%, #1b2a4b, transparent 40%),radial-gradient(circle at 70% 60%, #0e1a33, transparent 40%),#060a16; }
+.bg-grass { background:repeating-linear-gradient(45deg,#0a2f1f,#0a2f1f 10px,#0f3f2a 10px,#0f3f2a 20px); }
+.entity { position:absolute; width:64px; height:64px; border-radius:8px; }
+#player { background-image:url('Axl.png'); background-size:cover; background-position:center; }
+.enemy { background-image:url('Rain.png'); background-size:cover; background-position:center; }
+.coin { background:#f59e0b; border-radius:50%; width:18px; height:18px; box-shadow:0 0 8px rgba(245,158,11,.5); }
